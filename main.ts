@@ -18,6 +18,4 @@ basic.forever(function () {
         tira.setBrightness(200)
         tira.showColor(neopixel.colors(NeoPixelColors.Green))
     }
-    // Mostrar el valor de luz en la pantalla
-    basic.showNumber(luz)
 })
